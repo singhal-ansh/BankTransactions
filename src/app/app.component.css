@@ -1,0 +1,11 @@
+.app-shell {
+  width: min(1120px, calc(100% - 32px));
+  margin: 40px auto;
+}
+
+h1 {
+  margin: 0 0 24px;
+  color: #16324f;
+  font-size: 32px;
+  font-weight: 700;
+}

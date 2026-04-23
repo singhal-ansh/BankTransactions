@@ -1,0 +1,78 @@
+.transactions {
+  background: #ffffff;
+  border: 1px solid #d8e1ec;
+  border-radius: 8px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  background: #edf5f8;
+  border-bottom: 1px solid #d8e1ec;
+}
+
+label {
+  font-weight: 700;
+}
+
+input {
+  min-height: 38px;
+  padding: 7px 10px;
+  border: 1px solid #aebccd;
+  border-radius: 4px;
+}
+
+button {
+  min-height: 38px;
+  padding: 0 18px;
+  color: #ffffff;
+  background: #0f6b8f;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+button:hover {
+  background: #0b5876;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e5ebf2;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #16324f;
+  color: #ffffff;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.sortable {
+  cursor: pointer;
+}
+
+.sortable:hover {
+  background: #214766;
+}
+
+tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
